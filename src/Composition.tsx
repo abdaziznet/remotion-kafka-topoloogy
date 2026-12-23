@@ -1,4 +1,4 @@
-import { CalculateMetadataFunction, Composition } from "remotion";
+import { CalculateMetadataFunction, Composition, Interactive } from "remotion";
 
 type Props = {};
 
@@ -21,5 +21,8 @@ export const MyComposition = () => {
 };
 
 export const MyComponent: React.FC<Props> = () => {
-  return null;
+  return (
+    <>
+    </>
+  );
 };
